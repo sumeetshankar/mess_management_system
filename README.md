@@ -50,12 +50,6 @@ The *Hostel Mess Management System* is an innovative, token-based meal managemen
 - 📌 *Mobile Application* for better accessibility and ease of use.
 - 📌 *AI-based meal prediction system* to reduce food wastage.
 
----
-
-
-
-## 📩 Contact
-For any queries, feel free to contact us via [GitHub Issues](https://github.com/sachidanand-hede123/Hostel_Mess_Management_System/issues) or email.
 
 ---
 
@@ -103,7 +97,6 @@ For any queries, feel free to contact us via [GitHub Issues](https://github.com/
 ### 📸 Photos
 
 
-For more details, visit the [GitHub repository](https://github.com/sachidanand-hede123/Hostel_Mess_Management_System).
 
 
  Photos-
