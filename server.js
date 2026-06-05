@@ -6,6 +6,7 @@ const cors = require('cors');
 const mySqlPool = require('./db');
 const registerRoutes = require('./routes/register');
 const loginRoutes = require('./routes/login');
+const path = require('path');
 
 dotenv.config();
 
@@ -15,9 +16,12 @@ const app = express();
 app.use(morgan('dev'));
 app.use(express.json());
 app.use(cors());
+app.use(express.static(path.join(__dirname, 'frontend')));
 
 
-
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'frontend', 'index.html'));
+});
 // Routes
 app.use('/api', registerRoutes);
 app.use('/api', loginRoutes);
